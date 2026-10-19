@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "AIIO Hub Officially Launched",
+        "author": "AIIO Administration",
+        "category": "Announcement",
+        "content": "Welcome to the AIIO Hub! This platform is used to share AI frameworks, project updates, and guidelines for Map\u00faa students and administration.",
+        "timestamp": "2026-10-12 10:00 AM",
+        "comments": [
+            {
+                "id": 1,
+                "text": "Excited to see the AI frameworks!",
+                "timestamp": "2026-10-12 10:15 AM"
+            }
+        ]
+    }
+]

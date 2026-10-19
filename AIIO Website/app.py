@@ -27,7 +27,6 @@ def load_posts():
                 ]
             }
         ]
-        save_posts(initial_posts)
         return initial_posts
     
     try:

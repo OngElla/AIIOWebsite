@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "title": "AIIO Hub Officially Launched",
+        "author": "AIIO Administration",
+        "category": "Announcement",
+        "content": "Welcome to the AIIO Hub! This platform is used to share AI frameworks, project updates, and guidelines for Map\u00faa students and administration.",
+        "timestamp": "2026-10-12 10:00 AM",
+        "comments": []
+    },
+    {
+        "id": 2,
+        "title": "Hello and Welcome to the Artificial Intelligence Integration Office",
+        "author": "AIIO Admin",
+        "category": "Announcement",
+        "content": "Hello and welcome to the Artificial Intelligence Integration Office (AIIO)!\n\nArtificial Intelligence, or AI, is technology that enables computers and digital systems to perform tasks that normally require human intelligence. These tasks can include learning from information, understanding language, recognizing patterns, solving problems, and generating useful content.\n\nThe AIIO is here to provide helpful information, resources, guidance, and updates about AI. Whether you are learning the basics, exploring AI tools, or looking for support with AI-related projects, we are here to help you understand and use AI responsibly and effectively.\n\nWe look forward to sharing more AI knowledge with you!",
+        "timestamp": "2026-10-13 03:30 PM",
+        "comments": []
+    },
+    {
+        "id": 3,
+        "title": "AI Integration Framework: From Need to Continuous Improvement",
+        "author": "AIIO Admin",
+        "category": "Framework",
+        "content": "This five-step framework provides a simple path for integrating AI responsibly. Begin by discovering a real need, assess the available data and possible risks, design an appropriate AI solution, deploy it through testing and a careful launch, then continuously monitor and improve it. Responsible AI should guide every step so that solutions remain useful, safe, fair, and accountable.",
+        "image": "/static/ai-integration-framework.png",
+        "timestamp": "2026-10-13 04:00 PM",
+        "comments": []
+    }
+]

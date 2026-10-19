@@ -1,0 +1,370 @@
+{
+  "path": "C:\\Users\\Euan\\Downloads\\Ong_October Monthly Report.docx",
+  "paragraphs": [
+    {
+      "index": 0,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 1,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 2,
+      "style": "List Paragraph",
+      "text": "Monthly Objectives "
+    },
+    {
+      "index": 3,
+      "style": "List Paragraph",
+      "text": "List the goals or tasks assigned for this month."
+    },
+    {
+      "index": 4,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "style": "List Paragraph",
+      "text": "Activities and Tasks Completed\n"
+    },
+    {
+      "index": 6,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "style": "List Paragraph",
+      "text": "Learning and Skill Development"
+    },
+    {
+      "index": 8,
+      "style": "List Paragraph",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "style": "List Paragraph",
+      "text": "Challenges and Solutions"
+    },
+    {
+      "index": 11,
+      "style": "List Paragraph",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "style": "List Paragraph",
+      "text": "Feedback Received"
+    },
+    {
+      "index": 14,
+      "style": "List Paragraph",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "style": "List Paragraph",
+      "text": "Self-Assessment"
+    },
+    {
+      "index": 17,
+      "style": "List Paragraph",
+      "text": "Rate your performance and engagement this month (1 to 5, with 5 being the highest)."
+    },
+    {
+      "index": 18,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "style": "List Paragraph",
+      "text": "Supervisor’s Comments"
+    },
+    {
+      "index": 20,
+      "style": "Normal",
+      "text": ""
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "rows": [
+        [
+          "Student Name",
+          "Ella S. Ong"
+        ],
+        [
+          "Student Number",
+          "2021101542"
+        ],
+        [
+          "Program",
+          "BS Computer Engineering"
+        ],
+        [
+          "Internship Company",
+          "Mapua University – Artificial Intelligence Integration Office"
+        ],
+        [
+          "Supervisor",
+          "Dr. John Paul T. Cruz"
+        ],
+        [
+          "Month Number",
+          "3"
+        ],
+        [
+          "Date Range",
+          "October 1, 2026 – October 15, 2026"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "rows": [
+        [
+          "Objective 1: Session 2 Meeting for Agentic Workflow.\nObjective 2: Project Proposal, Creation of Project, and Group Project.\nObjective 3: ChatGPT Agentic Workflow Guide.\nObjective 4: Exploring capabilities of ChatGPT.\nObjective 5: Explore prebuilt Microsoft Copilot agents courses.  "
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "rows": [
+        [
+          "Date",
+          "Task / Activity",
+          "Time Spent",
+          "Deliverables",
+          "Skills Developed"
+        ],
+        [
+          "October 1 – October 2, 2026.",
+          "Discussion and Finalizing for the Internship Project.",
+          "8 hours",
+          "Project proposal Planning ",
+          "Communication skills, Group Collaboration, and Critical Thinking."
+        ],
+        [
+          "October 1 – October 2, 2026.",
+          "Exploring ChatGPT limits and restriction.",
+          "4 hours",
+          "Learning the limitations of the ChatGPT accounts.",
+          "Prompt Engineering, AI Literacy, and Agent Creation."
+        ],
+        [
+          "October 1 – October 2, 2026.",
+          "Start of Creating the ChatGPT Agentic Workflow Guide. ",
+          "1 hour",
+          "Prompting instructions to the AI and exploring on creating Custom GPT.",
+          "Documentation, and Prompt Engineering process."
+        ],
+        [
+          "October 1 – October 2, 2026.",
+          "Creating of the Project Proposal",
+          "1 hour",
+          "Exploring ChatGPT for additional features of the Project.",
+          "Prompt Engineering, AI Literacy, and Creating of Custom GPT."
+        ],
+        [
+          "October 1 – October 2, 2026.",
+          "Learning of Enhance business workflows with AI course.",
+          "2 hours",
+          "Learning on how AI can improve an existing business process.",
+          "AI workflow design, Prompt engineering, and AI tool utilization."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Finalizing and Signing of Project Proposal",
+          "2 hours",
+          "Finalization of the Project proposal and Signing to my Supervisor.",
+          "Documentation and Communication Skills."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Continue of Creating the ChatGPT Agentic Workflow Guide. ",
+          "8 hours",
+          "Prompting instructions to the AI and exploring on creating Custom GPT.",
+          "Documentation, and Prompt Engineering process."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Signing the Project Proposal to the Adviser",
+          "4 hours",
+          "Signing the project proposal to the Adviser",
+          "Documentation."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Onsite Office Assistant",
+          "4 hours",
+          "Office Support Duties.",
+          "Communication skills."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Developing the OJT Project.",
+          "10 hours",
+          "Functional Project Modules.",
+          "Prompt Engineering, System Engineering, Technical Development, and Problem Solving."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Group Project Planning.",
+          "8 hours",
+          "Task Breakdown and Implementation Schedule.",
+          "Team Collaboration and Task Delegation."
+        ],
+        [
+          "October 5 – October 9, 2026.",
+          "Exploring ChatGPT capabilities",
+          "4 hours",
+          "Generative AI Integration Research and Prompt Testing.",
+          "Prompt Engineering and Generative AI Utilization."
+        ],
+        [
+          "October 12 – October 15, 2026.",
+          "Finalization of the ChatGPT Agentic Workflow Guide.",
+          "6 hours",
+          "Prompting instructions to the AI and exploring on creating Custom GPT.",
+          "Documentation, and Prompt Engineering process."
+        ],
+        [
+          "October 12 – October 15, 2026.",
+          "Project Development",
+          "18",
+          "Functional Project Modules and Webpage creation.",
+          "Prompt Engineering, System Engineering, Technical Development, and Problem Solving."
+        ],
+        [
+          "October 12 – October 15, 2026.",
+          "Group Project Planning.",
+          "8 hours",
+          "Task Breakdown and Implementation Schedule.",
+          "Team Collaboration and Task Delegation."
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "rows": [
+        [
+          "Throughout this week in October, I have developed skills in AI utilization, prompt engineering, project planning, communication, documentation, collaboration, and critical thinking. Assisting in the facilitation of the Agentic Workflow training helped me improve my communication and coordination skills, particularly in interacting with participants and supporting training activities. I have also strengthened my teamwork, group collaboration, and planning skills when discussing the internship project. On exploring ChatGPT and continue on learning about Enhance Business Workflows with AI course has provide me great knowledge and skills in prompt Engineering and how AI can be applied to improve existing business processes. Overall, these activities helped me develop both technical and professional skills, particularly in using AI for workflow improvement, creating effective AI instructions, documenting processes, collaborating with others, and applying critical thinking to workplace tasks."
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "rows": [
+        [
+          "When creating the proposal, I encountered problems with the limitation of the ChatGPT as I am unable to connect it to social media for automation posting. So, with that I have decided that I will do the social media posting manually and create a webpage for the AIIO as a social media page for the posting of the frameworks. With this, I was able to finalize what my project will be and was able to be approved by my supervisor."
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "rows": [
+        [
+          "Our supervisor has praised our effort on the activity we have done throughout this week. Also, they will provide further feedback for the output we have submitted once they have checked the guide we have created.\n\n"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "rows": [
+        [
+          "Criteria",
+          "Rating",
+          "Comments"
+        ],
+        [
+          "Task Completion",
+          "3",
+          "It took a while before we completed some of the tasks."
+        ],
+        [
+          "Initiative & Proactivity",
+          "4",
+          "I have been taking initiative on some of the tasks handed to us."
+        ],
+        [
+          "Communication",
+          "3",
+          "There is a bit less communication happening these past few weeks."
+        ],
+        [
+          "Time Management",
+          "4",
+          "Able to prioritize the task but some have been less prioritized."
+        ],
+        [
+          "Learning Engagement",
+          "4",
+          "Able to learn more about the technical parts for the project and was able to develop a lot on technical skills."
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "rows": [
+        [
+          "\n\n\n\n\n\n"
+        ]
+      ]
+    }
+  ],
+  "headers": [
+    {
+      "paragraphs": [
+        ""
+      ],
+      "tables": [
+        [
+          [
+            "",
+            "MONTHLY OJT MONITORING FORM AND LEARNING JOURNAL",
+            "Document No.: FM-CL-51-00"
+          ],
+          [
+            "",
+            "MONTHLY OJT MONITORING FORM AND LEARNING JOURNAL",
+            "Effective Date: May 20, 2026"
+          ]
+        ]
+      ]
+    }
+  ],
+  "footers": [
+    {
+      "paragraphs": [
+        "Innovation and Development Office for Career Advancement and Lifelong Learning",
+        "GF North Building, Mapua University, Muralla Street, Barangay 658, Intramuros, Manila 1002, Philippines",
+        "Tel: +63 (2) 8247.5000 local 51240; Email: ojt@mapua.edu.ph ",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

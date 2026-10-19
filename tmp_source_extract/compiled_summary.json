@@ -1,0 +1,430 @@
+[
+  {
+    "week": 1,
+    "meta": {
+      "Student Name": "Ella S. Ong",
+      "Student Number": "2021101542",
+      "Program": "Bachelor of Science in Computer Engineering",
+      "Internship Company": "Artificial Intelligence Integration Office (AIIO), Mapúa University",
+      "Supervisor": "Dr. John Paul T. Cruz",
+      "Week Number": "1",
+      "Date Range": "September 2 – 7, 2026"
+    },
+    "objectives": [
+      "Start to Learn about Explore prebuilt Microsoft Copilot agents.",
+      "Create and Explore a Custom GPT.",
+      "Create and Explore Personal Knowledge Base with Codex and Obsidian.",
+      "Signing of OJT requirements.",
+      "Familiarization of ChatGPT and Copilot.",
+      "Learning about Direct creation (One Definite Method) and AI interview (Q&A Method).",
+      "Creating an Enrollment Guide GPT using Direct creation and AI interview."
+    ],
+    "activities": [
+      [
+        "September 2, 2026",
+        "Onboarding Meeting",
+        "1 hours",
+        "Outline of the OJT and Projects",
+        "None"
+      ],
+      [
+        "September 2, 2026",
+        "Create and Explore Personal Knowledge Base with Codex and Obsidian",
+        "1 hour",
+        "Learning and creating knowledge based with Codex and Obsidian.",
+        "Digital Organization, and Technical Skills."
+      ],
+      [
+        "September 2, 2026",
+        "Create and Explore a Custom GPT.",
+        "1 hour",
+        "Gaining knowledge and skill on creating custom GPT.",
+        "AI Literacy and Prompt Engineering Skills."
+      ],
+      [
+        "September 2, 2026",
+        "Signing of OJT requirements.",
+        "1 hour",
+        "Preparing the OJT requirements.",
+        "None"
+      ],
+      [
+        "September 3, 2026",
+        "Meeting with Dr. Sejera",
+        "3 hours",
+        "Meeting with Dr. Sejera and discussion on AI tools and future meeting.",
+        "AI materials and collaboration."
+      ],
+      [
+        "September 3, 2026",
+        "Learn about Explore prebuilt Microsoft Copilot agents.",
+        "1 hour",
+        "Learning more about the prebuilt Microsoft agents.",
+        "AI Literacy."
+      ],
+      [
+        "September 4, 2026",
+        "Creating of Enrollment process Guide to the school of Mapua using Direct creation and AI interview.",
+        "4 hours",
+        "Created and learn about a enrollment process using both Direct creation and AI interview.",
+        "Prompt Engineering, Process Documentation, Problem- Solving, and AI- Assisted Research"
+      ],
+      [
+        "September 4, 2026",
+        "Exploring ChatGPT for creating a custom GPT.",
+        "5 hours",
+        "Learning more about the functions on ChatGPT. Creating a Custom GPT successfully.",
+        "AI Literacy, and Prompt Engineering"
+      ],
+      [
+        "September 7, 2026",
+        "Creating a guide for custom GPT and Quality Assurance and Deployment.",
+        "8 hours",
+        "Learn to coordinate with other members. Exploring and Learning more about creating a custom GPT.",
+        "AI literary, Prompt Engineering, and teamwork"
+      ]
+    ],
+    "learning": "During this week I was able to learn more about creating custom GPT and knowledge based. I have learned how to prompt and create custom GPT, and knowledge based using ChatGPT and Obsidian. At first, I was struggling due to the internet connection and was unable to keep up on the first training. However, after reading the materials I was able to catch up and explore on creating a Custom GPT. Moreover, I have learned that prompting a custom GPT has 2 effective methods which are Direct creation and the AI interview. Both methods are both effective, but the AI interview provides accurate information as Direct creation requires restriction for gathering its answers to the internet. Overall, the skills and learning I have achieved for this week is to build custom GPT using 2 methods, creating project, and prebuilding Microsoft agents.",
+    "challenges": "The challenges I faced first was that the AI interview method that I have used does not directly answer the user or student question as during the AI interview I have mistakenly inform them to verify if the student is a currently enrolled, new, or returning student before answering their concern. In order to fix the issue, I tried 2 things and one of them is that I prompt a new one and redo the whole customer. However, it took a while and some information from the previous prompt is better. So, what I did for me to keep the previous prompt is that I inform GPT to remove the verification and answer the students concern as is and include that MD file to the already made custom GPT and provides a success output.",
+    "feedback": "Our supervisor has checked all of the works we have made and provide their appreciation and accepted our works."
+  },
+  {
+    "week": 2,
+    "meta": {
+      "Student Name": "Ella S. Ong",
+      "Student Number": "2021101542",
+      "Program": "Bachelor of Science in Computer Engineering",
+      "Internship Company": "Artificial Intelligence Integration Office (AIIO), Mapúa University",
+      "Supervisor": "Dr. John Paul T. Cruz",
+      "Week Number": "2",
+      "Date Range": "September 9 – 15, 2026"
+    },
+    "objectives": [
+      "Continue to Explore prebuilt Microsoft Copilot agents courses.",
+      "Creating a Guide on Custom GPT for PCM and Syllabus.",
+      "Meeting for Custom GPT.",
+      "Completing OJT documents.",
+      "Grok Bot Event",
+      "Research on ChatGPT capabilities and agent creation Mechanism"
+    ],
+    "activities": [
+      [
+        "September 9, 2026",
+        "Meeting for demonstration of Custom GPTs.",
+        "4 hours",
+        "Demonstration of the Custom GPT using PCM and Syllabus.",
+        "Learning more about creating a custom GPT, AI Literacy, and Prompt Engineering Process."
+      ],
+      [
+        "September 9, 2026",
+        "Meeting with Sir JP.",
+        "1 hour",
+        "Discussing objectives for week 2.",
+        "None"
+      ],
+      [
+        "September 9, 2026",
+        "Completing the OJT requirements.",
+        "2 hours",
+        "Finalizing the requirements.",
+        "None"
+      ],
+      [
+        "September 9, 2026",
+        "Learn about AI Fluency.",
+        "1 hour",
+        "Learning about AI and data.",
+        "AI Literacy and Prompt"
+      ],
+      [
+        "September 9, 2026",
+        "",
+        "",
+        "",
+        "Engineering process."
+      ],
+      [
+        "September 10, 2026",
+        "Meeting for demonstration of Custom GPTs.",
+        "3 hours",
+        "Demonstration of the Custom GPT using PCM and Syllabus.",
+        "Learning more about creating custom GPT, AI Literacy, and Prompt Engineering Process."
+      ],
+      [
+        "September 10, 2026",
+        "Creating and discussing the Guide for Custom GPT using PCM and Syllabus with another intern",
+        "4 hours",
+        "Brainstorming on creating the guide and providing insights on the best approach to use.",
+        "Documentation and teamwork."
+      ],
+      [
+        "September 11, 2026",
+        "Creating the Guide for Custom GPT using PCM and Syllabus.",
+        "4 hours",
+        "Prompting instructions to the AI and exploring on creating Custom GPT.",
+        "Documentation, and Prompt Engineering process."
+      ],
+      [
+        "September 11, 2026",
+        "Continuous learning of AI Fluency.",
+        "3 hours",
+        "Learning more about AI, machine learning, and Natural Language Processing.",
+        "AI literacy, Machine learning, and NLP."
+      ],
+      [
+        "September 14, 20226",
+        "Finalization and submitting of the Guide for Custom GPT using PCM and Syllabus",
+        "3 hours and 30 minutes",
+        "Documentation of the prompts and refining the guide.",
+        "Documentation and teamwork."
+      ],
+      [
+        "September 14, 20226",
+        "Research on ChatGPT capabilities.",
+        "4 hours",
+        "Learn more about ChatGPT capabilities in prompting and creating GPTs and projects.",
+        "Prompt Engineering process, AI research, and Custom GPT creation."
+      ],
+      [
+        "September 14, 20226",
+        "Register for Grok Bot Event",
+        "30 minutes",
+        "Registering for the Grok Bot",
+        "None"
+      ],
+      [
+        "September 15, 2026",
+        "Research on ChatGPT agent creation mechanism.",
+        "4 hours",
+        "Learn on building agents using ChatGPT Edu.",
+        "AI agent development, Prompt Engineering process, and ChatGPT edu features."
+      ],
+      [
+        "September 15, 2026",
+        "Grok Bot Event",
+        "4 hours",
+        "Learn about Grok Bot Agents.",
+        "AI agent development, Grok Bot agent features, and Prompt Engineering."
+      ]
+    ],
+    "learning": "The activities conducted this week provided me with valuable knowledge and opportunities to further develop my skills in artificial intelligence. I gained countless knowledge and skills during the demonstration of Custom GPT to the Heads of the departments and administration. Through the meeting, I learned more about the purpose of using specific methods and configurations when developing Custom GPTs, as well as the importance of properly structuring them to meet specific requirements. The learnings I have learned enable me to provide a more detailed explanation to the guide we created for attendees and provide more information to address their questions and concerns during the meeting. Aside from Custom GPTs, I also learn about AI algorithms and actions. Additionally, I have learned about creating a GPT agent, but there are still complications when creating an agent on ChatGPT. On the Grok Bot event, I learned how the Grok bot agent provide an efficient way to create task. Overall, the activities this week provided me with valuable knowledge and practical experience that contributed to the improvement of my skills, particularly in Custom GPT development, AI agents, and overall AI fluency.",
+    "challenges": "There are challenges that I have encountered especially in creating the Guide which is making sure the documentation includes a well detailed explanation of the process in creating Custom GPT. Also, I have to ensure that the Guide is well detailed, I include all steps and add a picture and arrow where the buttons. I carefully explained why such steps are required when creating a Custom GPT. Additionally, I explained the purpose and importance of each step to help users better understand why certain procedures are required when creating a Custom GPT. To ensure that no important details were overlooked, I sought assistance from one of my fellow interns to review the documentation before submitting it to our supervisor. After making the necessary revisions, the guide was successfully completed and provided a comprehensive and well-detailed reference for creating a Custom GPT.",
+    "feedback": "Our supervisor has praised us for the assistance we have done at the meeting. While our documentation is currently being reviewed by them."
+  },
+  {
+    "week": 3,
+    "meta": {
+      "Student Name": "Ella S. Ong",
+      "Student Number": "2021101542",
+      "Program": "Bachelor of Science in Computer Engineering",
+      "Internship Company": "Artificial Intelligence Integration Office (AIIO), Mapúa University",
+      "Supervisor": "Dr. John Paul T. Cruz",
+      "Week Number": "3",
+      "Date Range": "September 16 to 22, 2026"
+    },
+    "objectives": [
+      "Grok Bot Meeting.",
+      "Research on Ethics and Governance in using Custom GPT.",
+      "Research on Smart Tourism: How AI is Transforming Destinations and Visitor Experience.",
+      "Research on ChatGPT Edu capabilities and agent creation mechanism.",
+      "AIIO Agent Creation for AI Newsroom.",
+      "Continue to Explore prebuilt Microsoft Copilot agents courses."
+    ],
+    "activities": [
+      [
+        "September 16, 2026",
+        "Attending Grok Bot Meeting.",
+        "3 hours",
+        "Learn about Grok bot on Sales Engineering and sales.",
+        "AI tool proficiency, Prompt Engineering, and AI agent development."
+      ],
+      [
+        "September 16, 2026",
+        "Create and publish agents with Microsoft Copilot Studio.",
+        "2 hours",
+        "Learn what is an Agent, Creation and configure of Agent in Microsoft 365 copilot.",
+        "Agent Creation, agent configuration, and Prompt Engineering."
+      ],
+      [
+        "September 16, 2026",
+        "Exploring ChatGPT capabilities and plugins.",
+        "3 hours",
+        "Learn more about the custom GPT, Projects, and limits of the GPT.",
+        "Prompt Engineering, ChatGPT proficiency, and Custom AI workflow development."
+      ],
+      [
+        "September 17, 2026",
+        "Attending Grok Bot Meeting.",
+        "3 hours",
+        "Learn about Grok Marketing, creating a",
+        "AI agent Utilization, Business"
+      ],
+      [
+        "September 17, 2026",
+        "",
+        "",
+        "company from scratch, and post-Sales.",
+        "process optimization."
+      ],
+      [
+        "September 17, 2026",
+        "Continue with the course of Create and publish agents with Microsoft Copilot Studio.",
+        "1 hour",
+        "Create and Configure agents in Microsoft Copilot Studio.",
+        "Agent Configuration and Prompt Engineering."
+      ],
+      [
+        "September 17, 2026",
+        "Exploring ChatGPT capabilities and knowledge.",
+        "4 hours",
+        "Learn on the limitations and creating scheduled AI.",
+        "Prompt Engineering, Task automation, and Digital Literacy."
+      ],
+      [
+        "September 18, 2026",
+        "Meeting with Dr. Cruz.",
+        "1 hour",
+        "Task and deliverable for the week.",
+        "None"
+      ],
+      [
+        "September 18, 2026",
+        "Research on AI Ethics and Governance for Custom GPT.",
+        "3 hours",
+        "Learn about the limitations and challenges on AI Ethics and Creating AI governance Framework.",
+        "AI Ethics, responsible AI use, Research skill, and AI governance- knowledge."
+      ],
+      [
+        "September 18, 2026",
+        "Research on Agent creation on ChatGPT Edu.",
+        "4 hours",
+        "Learn on the creation of Agent using ChatGPT and learn its limitations and purposes.",
+        "AI agent development, Workflow design, and AI tool utilization."
+      ],
+      [
+        "September 21, 2026",
+        "Research on Smart Tourism and how AI impact tourist destination and visitor experience.",
+        "2 hours",
+        "Learn about the positive impact of AI to the local tourist destination and visitor experience.",
+        "Research Skills, AI application knowledge, and Digital Literacy."
+      ],
+      [
+        "September 21, 2026",
+        "Documentation for the AI Ethics and Governance using Custom GPT.",
+        "3 hours",
+        "Brainstorming with the other interns and report on AI Ethics and Governance in using Custom GPT.",
+        "Documentation, Teamwork and collaboration, and Research skills."
+      ],
+      [
+        "September 21, 2026",
+        "Documentation for the ChatGPT Edu capabilities and agent creation mechanism.",
+        "3 hours",
+        "Report on the capabilities and agent creation.",
+        "AI literacy, Documentation, and Research skills."
+      ],
+      [
+        "September 21, 2026",
+        "Creating AI agent.",
+        "1 hour",
+        "Researching and creating an AI agent similar to the AI newsroom.",
+        "Prompt Engineering, AI agent development, and AI tool utilization."
+      ],
+      [
+        "September 22, 2026",
+        "Documentation on Smart Tourism and how AI impact tourist destination and visitor experience.",
+        "3 hours",
+        "Resources on smart tourism topic.",
+        "Documentation, AI literacy, and Research skills."
+      ],
+      [
+        "September 22, 2026",
+        "Creation on AI agent.",
+        "4 hours",
+        "Brainstorming on the creation of AI agent using ChatGPT Edu, and creating a AI agent.",
+        "Prompt Engineering, AI agent development, Ai tool utilization."
+      ],
+      [
+        "September 22, 2026",
+        "Finalizing Documents.",
+        "1 hour",
+        "Ensuring all reports are refined before submitting.",
+        "Documentation, teamwork and collaboration."
+      ]
+    ],
+    "learning": "There are countless things I have learned and skills I have developed this week. One of the most important things I learned was how to create an AI governance framework to address ethical concerns in the use of AI. As AI continues to become more widely used, various ethical concerns have also emerged. Developing an AI governance framework can help ensure that AI is used responsibly and ethically while keeping its objectives aligned with the company’s policies and goals. I have also learned the impact of AI on tourist destinations and to the visitor. As AI provides a great range of positive impacts to both local tourist places and to the visitor, it also has some disadvantage especially if the place is more secluded and far from advanced technology. Furthermore, I learned how to create an AI agent using ChatGPT Edu. However, I also encountered some challenges during the process due to the limitations of my account. Overall, I gained valuable knowledge from the tasks assigned to us this week. These experiences helped me better understand how AI is developed, applied, and governed, as well as its growing impact on different industries and society.",
+    "challenges": "Most of the challenges I faced when creating an AI agent on ChatGPT Edu. When creating the Agent, I have first prompted the instruction using ChatGPT and research on creating the Agent. After gaining a better understanding of the process, I incorporated the required instructions into the agent. However, an error occurred whenever I tried to test and run the AI agent. I sought assistance from the other interns to determine whether the issue was related to my account or credits. After checking, they experienced the same issue and received the same output on their end. To complete the task, we decided to use a Custom GPT to implement the instructions instead. Through this alternative approach, we were able to complete the task and successfully deliver the assigned requirements.",
+    "feedback": "We have not yet received any feedback regarding the tasks we completed."
+  },
+  {
+    "week": 4,
+    "meta": {
+      "Student Name": "Ella S. Ong",
+      "Student Number": "2021101542",
+      "Program": "Bachelor of Science in Computer Engineering",
+      "Internship Company": "Artificial Intelligence Integration Office (AIIO), Mapúa University",
+      "Supervisor": "Dr. John Paul T. Cruz",
+      "Week Number": "4",
+      "Date Range": "September 23 to 29, 2026"
+    },
+    "objectives": [
+      "Session 2 Meeting for Agentic Workflow",
+      "Project Proposal",
+      "Exploring capabilities of ChatGPT",
+      "Exploring capabilities of Copilot"
+    ],
+    "activities": [
+      [
+        "September 23, 2026",
+        "Exploring ChatGPT Capabilities.",
+        "4 hours",
+        "Learning the limits of ChatGPT on our Accounts.",
+        "Prompt Engineering, AI Literacy, Group Collaboration, and Agent Creation."
+      ],
+      [
+        "September 23, 2026",
+        "Exploring Copilot Capabilities.",
+        "4 hours",
+        "Learning the limits of free Copilot account.",
+        "Prompt Engineering, AI Literacy, and Group Collaboration."
+      ],
+      [
+        "September 24, 2026",
+        "Onsite Office Assistant.",
+        "8 hours",
+        "NA",
+        "NA"
+      ],
+      [
+        "September 25, 2026",
+        "Onsite Office Assistant.",
+        "4 hours",
+        "NA",
+        "NA"
+      ],
+      [
+        "September 25, 2026",
+        "Agentic Workflow Training.",
+        "4 hours",
+        "Learn on creating projects and linking to files folder.",
+        "Prompt Engineering, AI Literacy, and Custom GPT Creation."
+      ],
+      [
+        "September 28, 2026",
+        "Session 2 Meeting for Agentic Workflow.",
+        "8 hours",
+        "Assisting on the facilitation of the training.",
+        "Communication skills."
+      ],
+      [
+        "September 29, 2026",
+        "Project Planning.",
+        "4 hours",
+        "Project proposal planning.",
+        "Group Collaboration, Brainstorming, Communication skills, and critical thinking."
+      ]
+    ],
+    "learning": "This week, I have developed new skills and gained knowledge from the activities which involved ChatGPT. I improved my AI literacy and prompt engineering skills by exploring the capabilities and limitations of ChatGPT and Copilot. During the training session, I also learned different techniques for prompting Custom GPTs and connecting them to files. Furthermore, the collaboration on the intern for the project has brought new insights on what we can do individually for the projects and as a group. Overall, these activities helped us better understand how AI tools can be applied to different tasks while improving our ability to collaborate, communicate, and plan projects effectively.",
+    "challenges": "There were several challenges that we encountered during this week, particularly with the limitations of our ChatGPT Edu accounts. The available credits could quickly run out when we used frequent prompts or tasks that required higher AI usage. Some features were also restricted and required approval from our supervisor before we could access them. To address these challenges, we waited for the credits to be refreshed and informed our supervisor whenever we encountered access limitations. Through this experience, we learned the importance of using prompts more carefully and efficiently to maximize the available credits and resources.",
+    "feedback": "Our supervisor has provided his gratitude for the help and will check the work we have done."
+  }
+]

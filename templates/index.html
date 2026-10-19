@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIIO Hub - AI Integration Office</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+        body { 
+            background-color: #0b0f19; 
+            color: #f1f5f9;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: 100vh;
+        }
+
+        /* Modern Dark Tech Navigation */
+        .tech-navbar { 
+            background: rgba(15, 23, 42, 0.9);
+            border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+            backdrop-filter: blur(12px);
+            padding: 0.8rem 0;
+        }
+
+        /* Large Logo with automatic white/background stripping */
+        .logo-img-large {
+            height: 80px; /* Scaled up significantly */
+            width: auto;
+            object-fit: contain;
+            mix-blend-mode: screen; /* Strips light/white backgrounds seamlessly */
+            filter: drop-shadow(0 0 12px rgba(6, 182, 212, 0.6));
+            transition: transform 0.3s ease;
+        }
+
+        .logo-img-large:hover {
+            transform: scale(1.05);
+        }
+
+        .brand-title {
+            font-weight: 800;
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Tech Card Styling */
+        .card-tech {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .card-tech:hover {
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+
+        .badge-tech {
+            background: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%);
+            color: #ffffff;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Modern Gradient Buttons */
+        .btn-tech-primary {
+            background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+            color: #ffffff;
+            border: none;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: all 0.2s ease;
+        }
+
+        .btn-tech-primary:hover {
+            background: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+            color: #ffffff;
+            box-shadow: 0 0 18px rgba(6, 182, 212, 0.5);
+        }
+
+        .btn-tech-outline {
+            border: 1.5px solid #38bdf8;
+            color: #38bdf8;
+            background: transparent;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: all 0.2s ease;
+        }
+
+        .btn-tech-outline:hover {
+            background: rgba(56, 189, 248, 0.15);
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
+        }
+
+        .comment-box {
+            background: rgba(15, 23, 42, 0.7);
+            border-left: 3px solid #38bdf8;
+            border-radius: 8px;
+        }
+
+        .form-control-tech {
+            background-color: #0f172a;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #f8fafc;
+            border-radius: 8px;
+        }
+
+        .form-control-tech:focus {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25);
+        }
+
+        .form-control-tech::placeholder {
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="app"></div>
+
+    <!-- Force load latest JS bundle -->
+    <script src="{{ url_for('static', filename='frontend.js') }}?v=5"></script>
+</body>
+</html>

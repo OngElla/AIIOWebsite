@@ -15,26 +15,21 @@
             min-height: 100vh;
         }
 
-        /* Modern Dark Tech Navigation */
         .tech-navbar { 
-            background: rgba(15, 23, 42, 0.9);
+            background: rgba(15, 23, 42, 0.95);
             border-bottom: 1px solid rgba(56, 189, 248, 0.2);
             backdrop-filter: blur(12px);
             padding: 0.8rem 0;
+            z-index: 1030;
         }
 
-        /* Large Logo with automatic white/background stripping */
         .logo-img-large {
-            height: 80px; /* Scaled up significantly */
+            height: 60px;
             width: auto;
             object-fit: contain;
-            mix-blend-mode: screen; /* Strips light/white backgrounds seamlessly */
-            filter: drop-shadow(0 0 12px rgba(6, 182, 212, 0.6));
-            transition: transform 0.3s ease;
-        }
-
-        .logo-img-large:hover {
-            transform: scale(1.05);
+            mix-blend-mode: screen; 
+            filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.5));
+            border-radius: 8px;
         }
 
         .brand-title {
@@ -45,24 +40,11 @@
             letter-spacing: -0.5px;
         }
 
-        .hero-banner {
-            background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
-            border: 1px solid rgba(56, 189, 248, 0.25);
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-        }
-
-        /* Tech Card Styling */
         .card-tech {
             background: #1e293b;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 16px;
             box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
-            transition: transform 0.2s ease, border-color 0.2s ease;
-        }
-
-        .card-tech:hover {
-            border-color: rgba(56, 189, 248, 0.4);
         }
 
         .badge-tech {
@@ -71,17 +53,14 @@
             font-weight: 600;
             padding: 6px 14px;
             border-radius: 20px;
-            letter-spacing: 0.5px;
         }
 
-        /* Modern Gradient Buttons */
         .btn-tech-primary {
             background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
             color: #ffffff;
             border: none;
             font-weight: 600;
             border-radius: 10px;
-            transition: all 0.2s ease;
         }
 
         .btn-tech-primary:hover {
@@ -96,13 +75,11 @@
             background: transparent;
             font-weight: 600;
             border-radius: 10px;
-            transition: all 0.2s ease;
         }
 
         .btn-tech-outline:hover {
             background: rgba(56, 189, 248, 0.15);
             color: #ffffff;
-            box-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
         }
 
         .comment-box {
@@ -112,21 +89,44 @@
         }
 
         .form-control-tech {
-            background-color: #0f172a;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #f8fafc;
+            background-color: #0f172a !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            color: #f8fafc !important;
             border-radius: 8px;
         }
 
         .form-control-tech:focus {
-            background-color: #0f172a;
-            color: #f8fafc;
-            border-color: #38bdf8;
-            box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25);
+            border-color: #38bdf8 !important;
+            box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25) !important;
         }
 
-        .form-control-tech::placeholder {
-            color: #94a3b8;
+        .tech-label {
+            color: #cbd5e1 !important;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .sidebar-sticky {
+            position: sticky;
+            top: 100px; 
+        }
+        
+        .nav-hover {
+            transition: all 0.2s;
+        }
+        
+        .nav-hover:hover {
+            background-color: rgba(56, 189, 248, 0.1);
+            color: #38bdf8 !important;
+            transform: translateX(5px);
+        }
+
+        .avatar-circle {
+            width: 70px; 
+            height: 70px; 
+            font-size: 2rem;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border: 2px solid #38bdf8;
         }
     </style>
 </head>
@@ -134,7 +134,7 @@
 
     <div id="app"></div>
 
-    <!-- Force load latest JS bundle -->
-    <script src="{{ url_for('static', filename='frontend.js') }}?v=5"></script>
+    <!-- The ?v=9 is critical here to bypass the cache -->
+    <script src="{{ url_for('static', filename='frontend.js') }}?v=10"></script>
 </body>
 </html>

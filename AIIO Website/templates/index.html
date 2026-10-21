@@ -106,7 +106,8 @@
     <header class="app-header">
         <div class="header-container">
             <div class="brand">
-                <img src="{{ url_for('static', filename='Logo.png') }}" alt="AIIO Logo" class="logo">
+                <!-- Cache-busting parameter added to bypass aggressive CDN caching -->
+                <img src="/static/Logo.png?v=new" alt="AIIO Logo" class="logo">
                 <div>
                     <h1>AIIO Hub</h1>
                     <p>ARTIFICIAL INTELLIGENCE INTEGRATION OFFICE</p>
@@ -194,6 +195,7 @@
         </div>
     </div>
 
-    <script src="{{ url_for('static', filename='frontend.js') }}"></script>
+    <!-- Ensure your JavaScript file connects properly -->
+    <script src="/static/frontend.js"></script>
 </body>
 </html>

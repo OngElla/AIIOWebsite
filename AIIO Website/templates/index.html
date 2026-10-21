@@ -128,13 +128,23 @@
             background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
             border: 2px solid #38bdf8;
         }
+
+        /* Highlight hover effect for trending sidebar tags */
+        .tag-hover {
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+        .tag-hover:hover {
+            border-color: #38bdf8 !important;
+            background-color: rgba(56, 189, 248, 0.1) !important;
+        }
     </style>
 </head>
 <body>
 
     <div id="app"></div>
 
-    <!-- The ?v=9 is critical here to bypass the cache -->
+    <!-- Force version 10 to bypass cache -->
     <script src="{{ url_for('static', filename='frontend.js') }}?v=10"></script>
 </body>
 </html>

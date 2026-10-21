@@ -48,7 +48,7 @@
 
         /* Main Feed */
         .main-feed { display: flex; flex-direction: column; gap: 1.5rem; }
-        .feed-header { display: none; } /* Hidden to match your clean screenshot */
+        .feed-header { display: none; }
         
         .post-card { transition: transform 0.2s; }
         .post-card:hover { border-color: var(--indigo-accent); }
@@ -160,4 +160,41 @@
                     No announcements found.
                 </div>
             </div>
-        </section
+        </section>
+
+        <!-- Right Widgets Sidebar (This is the part that was missing) -->
+        <aside class="sidebar-right">
+            <div class="card widget">
+                <h3>🔥 Trending AI Topics</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; margin-bottom: 1rem;">Post with a #hashtag to see it trending here!</p>
+                <div id="trending-hashtags"></div>
+                
+                <div class="system-status">
+                    <h4>System Status</h4>
+                    <div class="status-indicator">
+                        <div class="status-dot"></div>
+                        All systems operational
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-card">
+            <h3>Employee Login</h3>
+            <form id="login-form">
+                <input type="text" id="login-username" placeholder="Username" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="closeLoginModal()">Cancel</button>
+                    <button type="submit" class="btn-primary">Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/frontend.js"></script>
+</body>
+</html>

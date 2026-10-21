@@ -108,7 +108,7 @@
         <div class="header-container">
             <div class="brand">
                 <!-- Lowercase logo.png with a cache-buster attached -->
-                <img src="/static/logo.png?v=lowercase" alt="AIIO Logo" class="logo">
+                <img src="{{ url_for('static', filename='logo.png', v='1') }}" alt="AIIO Logo" class="logo">
                 <div>
                     <h1>AIIO Hub</h1>
                     <p>ARTIFICIAL INTELLIGENCE INTEGRATION OFFICE</p>

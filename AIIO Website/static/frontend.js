@@ -173,6 +173,9 @@ function getInlinePostCreator() {
                     </div>
                 </div>
                 <textarea id="post-content" class="form-control form-control-tech form-control-sm mb-3" rows="3" placeholder="What's happening? Be sure to use #hashtags..." required></textarea>
+                <input type="text" id="post-image" class="form-control form-control-tech form-control-sm mb-2" placeholder="Image URL (optional)">
+                <input type="text" id="post-image-alt" class="form-control form-control-tech form-control-sm mb-2" placeholder="Image alternative text (optional)">
+                <input type="text" id="post-image-caption" class="form-control form-control-tech form-control-sm mb-3" placeholder="Image caption (optional)">
                 <div class="text-end">
                     <button type="submit" class="btn btn-tech-primary btn-sm px-4 fw-bold">Publish Post</button>
                 </div>
@@ -245,6 +248,12 @@ async function showFeed() {
 
             // MAGIC: Use Regex to replace plain text #hashtags with clickable span links inside the post content!
             const formattedContent = post.content.replace(/(#\w+)/g, `<span class="text-info fw-bold tag-hover" style="text-decoration: underline;" onclick="filterByHashtag('$1')">$1</span>`);
+            const imageHTML = post.image ? `
+                <figure class="framework-figure mb-4">
+                    <img src="${post.image}" alt="${post.image_alt || post.title}" class="framework-image" loading="lazy">
+                    ${post.image_caption ? `<figcaption class="framework-caption px-3 py-2">${post.image_caption}</figcaption>` : ''}
+                </figure>
+            ` : '';
 
             feedHTML += `
                 <div class="card mb-4 card-tech">
@@ -255,6 +264,7 @@ async function showFeed() {
                         </div>
                         <h4 class="card-title text-white fw-bold mb-2">${post.title}</h4>
                         <h6 class="card-subtitle mb-3 text-info opacity-75" style="font-size: 0.85rem;">Published by: <strong class="text-white">${post.author}</strong></h6>
+                        ${imageHTML}
                         <p class="card-text fs-5 text-slate-200" style="white-space: pre-wrap; color: #e2e8f0; line-height: 1.6;">${formattedContent}</p>
                         
                         ${deleteBtn ? `<div class="text-end border-top border-secondary pt-2 mb-3">${deleteBtn}</div>` : ''}
@@ -363,7 +373,10 @@ async function handlePostSubmit(event) {
         title: document.getElementById('post-title').value,
         author: document.getElementById('post-author').value,
         category: document.getElementById('post-category').value,
-        content: document.getElementById('post-content').value
+        content: document.getElementById('post-content').value,
+        image: document.getElementById('post-image').value.trim() || null,
+        image_alt: document.getElementById('post-image-alt').value.trim() || null,
+        image_caption: document.getElementById('post-image-caption').value.trim() || null
     };
 
     await fetch('/api/post', {

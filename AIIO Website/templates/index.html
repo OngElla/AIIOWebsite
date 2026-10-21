@@ -88,6 +88,28 @@
             border-radius: 8px;
         }
 
+        .framework-figure {
+            overflow: hidden;
+            background: #0f172a;
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            border-radius: 14px;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.12);
+        }
+
+        .framework-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .framework-caption {
+            color: #94a3b8;
+            font-size: 0.82rem;
+            line-height: 1.5;
+            border-top: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
         .form-control-tech {
             background-color: #0f172a !important;
             border: 1px solid rgba(255, 255, 255, 0.2) !important;
@@ -144,7 +166,7 @@
 
     <div id="app"></div>
 
-    <!-- Force version 10 to bypass cache -->
-    <script src="{{ url_for('static', filename='frontend.js') }}?v=10"></script>
+    <!-- Force version 11 to bypass cache -->
+    <script src="{{ url_for('static', filename='frontend.js') }}?v=11"></script>
 </body>
 </html>

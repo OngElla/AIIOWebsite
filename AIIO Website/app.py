@@ -87,6 +87,9 @@ def create_post():
             'author': data.get('author'),
             'category': data.get('category'),
             'content': data.get('content'),
+            'image': data.get('image'),
+            'image_alt': data.get('image_alt'),
+            'image_caption': data.get('image_caption'),
             'timestamp': datetime.now().strftime("%Y-%m-%d %I:%M %p"),
             'comments': []
         }

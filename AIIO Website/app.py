@@ -7,6 +7,9 @@ import certifi
 app = Flask(__name__)
 app.secret_key = 'aiio_super_secret_key_2026'
 
+# Custom key for ChatGPT or external scripts to bypass login
+API_SECRET_KEY = "aiio_automation_secret_key_2026"
+
 def get_db_collection():
     MONGO_URI = os.environ.get('MONGODB_URI')
     if not MONGO_URI:
@@ -45,24 +48,13 @@ def get_posts():
     try:
         posts_collection = get_db_collection()
         
-        # Initialize default post if database is completely empty
-        if posts_collection.count_documents({}) == 0:
-            posts_collection.insert_one({
-                'id': 1,
-                'title': 'AIIO Hub Officially Launched',
-                'author': 'AIIO Administration',
-                'category': 'Announcement',
-                'content': 'Welcome to the AIIO Hub! MongoDB Atlas is successfully connected.',
-                'timestamp': datetime.now().strftime("%Y-%m-%d %I:%M %p"),
-                'comments': []
-            })
-
+        # Fetch all posts cleanly (returns [] when database is completely empty)
         posts = list(posts_collection.find({}, {'_id': 0}))
         posts.sort(key=lambda x: x.get('id', 0), reverse=True)
         return jsonify(posts)
     
     except Exception as e:
-        # MAGIC: If MongoDB fails, push the exact error to the frontend feed!
+        # Diagnostic error post if MongoDB fails
         error_post = {
             "id": 999,
             "title": "Database Connection Error",
@@ -76,13 +68,16 @@ def get_posts():
 
 @app.route('/api/post', methods=['POST'])
 def create_post():
-    if session.get('role') != 'employee':
+    # Allow request if user is logged in OR if a valid API Key header is provided
+    api_key = request.headers.get('X-API-Key')
+    if session.get('role') != 'employee' and api_key != API_SECRET_KEY:
         return jsonify({'success': False, 'message': 'Access Denied'})
         
     try:
         posts_collection = get_db_collection()
         data = request.get_json(silent=True) or {}
         
+        # Find the highest existing ID to increment
         last_post = posts_collection.find_one(sort=[("id", -1)])
         new_id = (last_post['id'] + 1) if last_post else 1
 

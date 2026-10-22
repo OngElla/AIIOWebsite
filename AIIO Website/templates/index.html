@@ -61,6 +61,8 @@
         .post-author { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem; }
         .post-author strong { color: var(--text-main); }
         .post-content { font-size: 1.05rem; margin-bottom: 1.5rem; color: #cbd5e1; }
+        .post-framework-figure { margin: 0 0 1.25rem; }
+        .post-framework-image { display: block; width: 100%; height: auto; max-height: 720px; object-fit: contain; border-radius: 10px; border: 1px solid var(--border-color); background: #071a32; }
         .hashtag { color: var(--cyan-glow); cursor: pointer; }
         .hashtag:hover { text-decoration: underline; }
 
@@ -101,6 +103,24 @@
         .system-status h4 { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.5rem; }
         .status-indicator { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--text-muted); }
         .status-dot { width: 10px; height: 10px; background-color: #10b981; border-radius: 50%; box-shadow: 0 0 8px #10b981; }
+
+        @media (max-width: 980px) {
+            .app-layout { grid-template-columns: 210px minmax(0, 1fr); }
+            .sidebar-right { display: none; }
+        }
+
+        @media (max-width: 720px) {
+            .app-header { padding: 0.85rem 1rem; }
+            .header-container { align-items: flex-start; gap: 1rem; }
+            .brand h1 { font-size: 1.2rem; }
+            .brand p { letter-spacing: 1px; }
+            .app-layout { grid-template-columns: 1fr; margin: 1rem auto; }
+            .sidebar-left { gap: 0.75rem; }
+            .profile-card { display: none; }
+            .sidebar-nav { flex-direction: row; overflow-x: auto; border-top: 0; padding-top: 0; }
+            .sidebar-nav a { flex: 0 0 auto; }
+            .post-card { padding: 1rem; }
+        }
     </style>
 </head>
 <body>

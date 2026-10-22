@@ -1,0 +1,62 @@
+{
+  "policy": {
+    "interval_days": 3,
+    "required_hashtag": "#Framework",
+    "source_order_rule": "Use every supplied document topic before using an external research topic.",
+    "external_research_rule": "After all supplied document topics are published, use credible academic research with a verified DOI and do not repeat a topic."
+  },
+  "posts": [
+    {
+      "source_key": "one-definite-prompt",
+      "source_type": "document",
+      "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\One-Definite-Prompt (1).pdf",
+      "topic": "One Definite Prompt Framework",
+      "status": "published"
+    },
+    {
+      "source_key": "syllabus-migration",
+      "source_type": "document",
+      "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\Syllabus Migration_Building-a-Custom-GPT-Guide-v2.pdf",
+      "topic": "Responsible Syllabus Migration Cycle",
+      "status": "ready",
+      "design_direction": "Clockwise cycle on a deep navy academic grid with warm-red institutional accents.",
+      "title": "Responsible Syllabus Migration Cycle",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "Turn syllabus updates into a controlled, reusable cycle: prepare verified and authorized files, work inside an isolated project, run the migration with explicit no-invention rules, review only supported outputs, package the proven workflow as a reusable skill, and improve it through feedback. When a mapping is missing, keep the affected fields blank and document the gap instead of guessing. #Framework #SyllabusMigration #ResponsibleAI #AILiteracy",
+      "image": "static/responsible-syllabus-migration-cycle.png",
+      "image_alt": "Six-stage Responsible Syllabus Migration Cycle: prepare verified files, create an isolated project, run controlled migration, review supported outputs, reuse as a skill, and improve with feedback, centered on human oversight and no invented mappings."
+    },
+    {
+      "source_key": "question-answer-method",
+      "source_type": "document",
+      "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\Question & Answer Method.pdf",
+      "topic": "Question-and-Answer Prompt Discovery",
+      "status": "pending",
+      "design_direction": "Editorial interview pathway with speech-bubble nodes and a light background; do not reuse the cycle design."
+    },
+    {
+      "source_key": "verified-custom-gpt-lifecycle",
+      "source_type": "document",
+      "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\Building-a-Custom-GPT-Guide.pdf",
+      "topic": "Verified Custom GPT Lifecycle",
+      "status": "pending",
+      "design_direction": "Layered governance architecture with a strong verification rail; do not reuse earlier layouts."
+    },
+    {
+      "source_key": "pcm-method-selection",
+      "source_type": "document",
+      "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\PCM_Building-a-Custom-GPT-Guide-v2.pdf",
+      "topic": "Choosing Direct Instruction or Interview Method",
+      "status": "pending",
+      "design_direction": "Two-path decision framework converging on a tested PCM assistant; do not reuse earlier layouts."
+    }
+  ],
+  "future_topics_after_documents": [
+    "AI literacy",
+    "AI policy",
+    "Best-use AI practices",
+    "Student AI assistants",
+    "Responsible AI assessment",
+    "Human oversight in education"
+  ]
+}

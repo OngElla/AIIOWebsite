@@ -111,6 +111,12 @@ function createPostCardHTML(post) {
     `).join('');
 
     const formattedContent = escapeHTML(post.content || '').replace(/#(\w+)/g, '<span class="hashtag" onclick="filterByHashtag(\'$1\')">#$1</span>');
+    const imageURL = safeImageURL(post.image);
+    const frameworkImageHTML = imageURL ? `
+        <figure class="post-framework-figure">
+            <img class="post-framework-image" src="${escapeHTML(imageURL)}" alt="${escapeHTML(post.image_alt || `${post.title || 'AIIO framework'} visual framework`)}" loading="lazy">
+        </figure>
+    ` : '';
 
     return `
         <div class="post-card" id="post-${post.id}">
@@ -120,6 +126,7 @@ function createPostCardHTML(post) {
             </div>
             <h2 class="post-title">${escapeHTML(post.title || '')}</h2>
             <div class="post-author">Published by: <strong>${escapeHTML(post.author || 'AIIO Team')}</strong></div>
+            ${frameworkImageHTML}
             <div class="post-content">${formattedContent}</div>
             
             ${isEmployee ? `
@@ -140,6 +147,14 @@ function createPostCardHTML(post) {
             </div>
         </div>
     `;
+}
+
+function safeImageURL(value) {
+    const url = String(value || '').trim();
+    if (/^\/static\/[A-Za-z0-9._/-]+$/.test(url)) return url;
+    if (/^https:\/\//i.test(url)) return url;
+    if (/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=\s]+$/i.test(url)) return url;
+    return '';
 }
 
 // Hashtag Filtering

@@ -3,6 +3,7 @@ from datetime import datetime
 import os
 from pymongo import MongoClient
 import certifi
+import json
 
 app = Flask(__name__)
 app.secret_key = 'aiio_super_secret_key_2026'
@@ -16,6 +17,12 @@ def get_db_collection():
     
     client = MongoClient(MONGO_URI, tlsCAFile=certifi.where(), serverSelectionTimeoutMS=5000)
     return client['aiio_database']['posts']
+
+def get_local_posts():
+    """Keep the local preview useful when MongoDB is not configured."""
+    posts_path = os.path.join(app.root_path, 'posts.json')
+    with open(posts_path, 'r', encoding='utf-8') as posts_file:
+        return json.load(posts_file)
 
 @app.route('/')
 def home():
@@ -43,6 +50,11 @@ def logout():
 
 @app.route('/api/posts')
 def get_posts():
+    if not os.environ.get('MONGODB_URI'):
+        posts = get_local_posts()
+        posts.sort(key=lambda x: x.get('id', 0), reverse=True)
+        return jsonify(posts)
+
     try:
         posts_collection = get_db_collection()
         posts = list(posts_collection.find({}, {'_id': 0}))
@@ -79,6 +91,9 @@ def create_post():
             'author': data.get('author'),
             'category': data.get('category'),
             'content': data.get('content'),
+            'image': data.get('image'),
+            'image_alt': data.get('image_alt'),
+            'source_key': data.get('source_key'),
             'timestamp': datetime.now().strftime("%Y-%m-%d %I:%M %p"),
             'comments': []
         }

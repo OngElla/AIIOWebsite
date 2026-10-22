@@ -23,5 +23,17 @@
         "image": "/static/one-definite-prompt-framework.png",
         "timestamp": "2026-10-20 01:25 PM",
         "comments": []
+    },
+    {
+        "id": 3,
+        "title": "Responsible Syllabus Migration Cycle",
+        "author": "Artificial Intelligence Integration Office",
+        "category": "Framework",
+        "content": "Turn syllabus updates into a controlled, reusable cycle: prepare verified and authorized files, work inside an isolated project, run the migration with explicit no-invention rules, review only supported outputs, package the proven workflow as a reusable skill, and improve it through feedback. When a mapping is missing, keep the affected fields blank and document the gap instead of guessing. #Framework #SyllabusMigration #ResponsibleAI #AILiteracy",
+        "image": "/static/responsible-syllabus-migration-cycle.png",
+        "image_alt": "Six-stage Responsible Syllabus Migration Cycle: prepare verified files, create an isolated project, run controlled migration, review supported outputs, reuse as a skill, and improve with feedback, centered on human oversight and no invented mappings.",
+        "source_key": "syllabus-migration",
+        "timestamp": "2026-10-22 02:00 PM",
+        "comments": []
     }
 ]

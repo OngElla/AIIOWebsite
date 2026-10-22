@@ -21,6 +21,8 @@
         "category": "Framework",
         "content": "The One Definite Prompt Framework is a structured way to build a focused Custom GPT from one consolidated set of instructions. First, define the assistant's role, intended users, and goal. Gather information from official sources, then refine it with the required processes, FAQs, error handling, and clear boundaries. Consolidate everything into one master prompt, configure the Custom GPT with that prompt, and validate its responses through testing. Continue restricting unverified sources and improving the instructions so the assistant remains clear, focused, accurate, and reliable.",
         "image": "/static/one-definite-prompt-framework.png",
+        "image_alt": "One Definite Prompt Framework showing six stages: define, source, refine, consolidate, configure, and validate.",
+        "source_key": "one-definite-prompt",
         "timestamp": "2026-10-20 01:25 PM",
         "comments": []
     },

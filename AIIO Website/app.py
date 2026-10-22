@@ -103,6 +103,29 @@ def create_post():
     except Exception as e:
         return jsonify({'success': False, 'message': f'DB Error: {str(e)}'})
 
+@app.route('/api/post/<int:post_id>', methods=['PATCH'])
+def update_post(post_id):
+    api_key = request.headers.get('X-API-Key')
+    if session.get('role') != 'employee' and api_key != API_SECRET_KEY:
+        return jsonify({'success': False, 'message': 'Access Denied'})
+
+    try:
+        posts_collection = get_db_collection()
+        data = request.get_json(silent=True) or {}
+        allowed_fields = {
+            'title', 'author', 'category', 'content', 'image', 'image_alt', 'source_key'
+        }
+        updates = {key: data[key] for key in allowed_fields if key in data}
+        if not updates:
+            return jsonify({'success': False, 'message': 'No supported fields provided.'})
+
+        result = posts_collection.update_one({'id': post_id}, {'$set': updates})
+        if result.matched_count == 0:
+            return jsonify({'success': False, 'message': 'Post not found.'})
+        return jsonify({'success': True})
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'DB Error: {str(e)}'})
+
 @app.route('/api/post/delete/<int:post_id>', methods=['POST', 'DELETE'])
 def delete_post(post_id):
     if session.get('role') != 'employee':

@@ -18,13 +18,14 @@
       "source_type": "document",
       "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\Syllabus Migration_Building-a-Custom-GPT-Guide-v2.pdf",
       "topic": "Responsible Syllabus Migration Cycle",
-      "status": "ready",
+      "status": "published",
       "design_direction": "Clockwise cycle on a deep navy academic grid with warm-red institutional accents.",
       "title": "Responsible Syllabus Migration Cycle",
       "author": "Artificial Intelligence Integration Office",
       "caption": "Turn syllabus updates into a controlled, reusable cycle: prepare verified and authorized files, work inside an isolated project, run the migration with explicit no-invention rules, review only supported outputs, package the proven workflow as a reusable skill, and improve it through feedback. When a mapping is missing, keep the affected fields blank and document the gap instead of guessing. #Framework #SyllabusMigration #ResponsibleAI #AILiteracy",
       "image": "static/responsible-syllabus-migration-cycle.png",
-      "image_alt": "Six-stage Responsible Syllabus Migration Cycle: prepare verified files, create an isolated project, run controlled migration, review supported outputs, reuse as a skill, and improve with feedback, centered on human oversight and no invented mappings."
+      "image_alt": "Six-stage Responsible Syllabus Migration Cycle: prepare verified files, create an isolated project, run controlled migration, review supported outputs, reuse as a skill, and improve with feedback, centered on human oversight and no invented mappings.",
+      "published_at": "2026-10-24T06:14:36.131954+00:00"
     },
     {
       "source_key": "question-answer-method",

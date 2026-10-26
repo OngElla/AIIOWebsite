@@ -32,8 +32,13 @@
       "source_type": "document",
       "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\Question & Answer Method.pdf",
       "topic": "Question-and-Answer Prompt Discovery",
-      "status": "pending",
-      "design_direction": "Editorial interview pathway with speech-bubble nodes and a light background; do not reuse the cycle design."
+      "status": "ready",
+      "design_direction": "Editorial interview pathway with speech-bubble nodes and a light background; do not reuse the cycle design.",
+      "title": "Question-and-Answer Prompt Discovery",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "Turn staff knowledge into a detailed assistant through a guided interview. Frame the assistant, let ChatGPT ask focused questions, answer with verified process knowledge, clarify gaps and errors, consolidate the results into a master prompt, then configure and test. This method is thorough and customizable, but time-intensive and limited to its prepared context - unclear cases still need human review. #Framework #PromptDiscovery #CustomGPT #ResponsibleAI",
+      "image": "static/question-answer-prompt-discovery.png",
+      "image_alt": "Six-stage Question-and-Answer Prompt Discovery pathway: frame the assistant, begin the interview, answer with evidence, clarify gaps and errors, consolidate the prompt, and configure and test, with a caution that the method is detailed but time-intensive and limited to prepared context."
     },
     {
       "source_key": "verified-custom-gpt-lifecycle",

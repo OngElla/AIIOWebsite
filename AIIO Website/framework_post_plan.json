@@ -46,13 +46,14 @@
       "source_type": "document",
       "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\Building-a-Custom-GPT-Guide.pdf",
       "topic": "Verified Custom GPT Lifecycle",
-      "status": "ready",
+      "status": "published",
       "design_direction": "Layered governance architecture with a strong verification rail; do not reuse earlier layouts.",
       "title": "Verified Custom GPT Lifecycle",
       "author": "Artificial Intelligence Integration Office",
       "caption": "Build a trustworthy Custom GPT from the ground up: define a focused use case, gather official sources, capture exceptions, organize knowledge into maintainable files, enable only the capabilities the workflow needs, then test routine tasks, edge cases, and zero-guessing behavior before a controlled pilot. Keep official evidence, human authority, and regular review connected to every layer. #Framework #CustomGPT #ResponsibleAI #AIGovernance",
       "image": "static/verified-custom-gpt-lifecycle.png",
-      "image_alt": "Layered Verified Custom GPT Lifecycle with six stages from defining the use case to testing, piloting, and improvement, connected to a verification rail for official sources, zero guessing, and human authority."
+      "image_alt": "Layered Verified Custom GPT Lifecycle with six stages from defining the use case to testing, piloting, and improvement, connected to a verification rail for official sources, zero guessing, and human authority.",
+      "published_at": "2026-10-28T07:04:13.672101+00:00"
     },
     {
       "source_key": "pcm-method-selection",

@@ -60,8 +60,13 @@
       "source_type": "document",
       "source_path": "C:\\Users\\Euan\\Downloads\\OJT Files\\Projects and  documentation\\PCM_Building-a-Custom-GPT-Guide-v2.pdf",
       "topic": "Choosing Direct Instruction or Interview Method",
-      "status": "pending",
-      "design_direction": "Two-path decision framework converging on a tested PCM assistant; do not reuse earlier layouts."
+      "status": "ready",
+      "design_direction": "Two-path decision framework converging on a tested PCM assistant; do not reuse earlier layouts.",
+      "title": "Custom GPT Method Selection",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "Choose the prompt-building method that fits your process. Use Direct Instruction when requirements are complete, the workflow is well defined, and you want full control with faster setup. Use the Interview Method when details are still missing and guided questions can uncover users, inputs, sections, unknowns, and guardrails. Both paths should end in clear instructions, careful configuration, and testing - with placeholders for uncertainties and no invented official details. #Framework #CustomGPT #PCM #ResponsibleAI",
+      "image": "static/custom-gpt-method-selection.png",
+      "image_alt": "Two-path Custom GPT Method Selection framework: complete requirements lead to Direct Instruction for a well-defined process, full control, and faster setup; missing details lead to the Interview Method for AI-guided questions and deeper discovery; both paths converge on creating instructions, configuring, and testing."
     }
   ],
   "future_topics_after_documents": [

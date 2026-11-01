@@ -4,6 +4,7 @@ import os
 from pymongo import MongoClient
 import certifi
 import json
+from daily_email import register_daily_email
 
 app = Flask(__name__)
 app.secret_key = 'aiio_super_secret_key_2026'
@@ -163,6 +164,8 @@ def add_comment(post_id):
         return jsonify({'success': False, 'message': 'Post not found.'})
     except Exception as e:
         return jsonify({'success': False, 'message': str(e)})
+
+register_daily_email(app, get_db_collection)
 
 if __name__ == '__main__':
     app.run(debug=True, port=5000)

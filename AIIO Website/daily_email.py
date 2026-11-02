@@ -18,6 +18,26 @@ RECIPIENT = 'esong@mymail.mapua.edu.ph'
 MANILA = timezone(timedelta(hours=8))
 
 
+def provider_error_details(response):
+    """Expose useful provider errors without logging credentials or email bodies."""
+    try:
+        body = response.json()
+    except ValueError:
+        body = {}
+    if not isinstance(body, dict):
+        body = {}
+    details = {}
+    for field in ('name', 'message'):
+        value = str(body.get(field) or '')
+        for name in ('RESEND_API_KEY', 'CRON_SECRET', 'MONGODB_URI'):
+            secret = os.environ.get(name)
+            if secret:
+                value = value.replace(secret, '[redacted]')
+        value = re.sub(r're_[A-Za-z0-9_-]+', '[redacted]', value)
+        details['provider_' + field] = ' '.join(value.split())[:600]
+    return details
+
+
 def post_key(post):
     # MongoDB identity survives edits and prevents reused numeric IDs colliding.
     identity = post.get('source_key') or str(post['_id'])
@@ -114,7 +134,8 @@ def deliver_daily(posts, now=None, send=None):
         )
         if not 200 <= response.status_code < 300:
             # Retain pending even on errors: a timeout/5xx can hide an accepted send.
-            return {'status': 'provider_error', 'provider_status': response.status_code}, 502
+            return {'status': 'provider_error', 'provider_status': response.status_code,
+                    **provider_error_details(response)}, 502
         message_id = response.json().get('id')
         if not message_id:
             raise RuntimeError('Email provider returned no message ID.')
@@ -146,9 +167,13 @@ def register_daily_email(app, get_posts_collection):
             return jsonify({'status': 'configuration_missing', 'variables': missing}), 503
         try:
             result, status = deliver_daily(get_posts_collection())
-        except Exception:
-            app.logger.error('Daily email failed; inspect MongoDB pending state and Resend logs.')
-            result, status = {'status': 'delivery_error'}, 502
+        except Exception as error:
+            # Exception text can include database credentials; report only the class.
+            result, status = {'status': 'delivery_error',
+                              'error_type': type(error).__name__}, 502
+        # Warnings are emitted by Flask's default logger, including successful skips.
+        # The result contains diagnostics only, never the saved payload or headers.
+        app.logger.warning('AIIO daily email result: %s', result)
         response = jsonify(result)
         response.headers['Cache-Control'] = 'no-store'
         return response, status

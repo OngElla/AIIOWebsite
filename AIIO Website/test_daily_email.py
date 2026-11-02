@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 from flask import Flask
 from pymongo.errors import DuplicateKeyError
 
-from daily_email import deliver_daily, email_payload, register_daily_email
+from daily_email import deliver_daily, email_payload, register_daily_email, provider_error_details
 
 
 class State:
@@ -126,6 +126,30 @@ class EmailTests(unittest.TestCase):
         with patch.dict(os.environ, {'EMAIL_FROM': ''}):
             self.assertEqual(client.get(url, headers=headers).status_code, 503)
         get_posts.assert_not_called()
+
+    def test_provider_rejection_is_visible_without_secrets(self):
+        self.send.return_value = Mock(status_code=403, json=lambda: {
+            'name': 'validation_error', 'message': 'Sending domain is not verified.'})
+        result, status = self.run_delivery()
+        self.assertEqual(status, 502)
+        self.assertEqual(result['provider_status'], 403)
+        self.assertEqual(result['provider_message'], 'Sending domain is not verified.')
+        self.assertIn('pending', self.state.doc)
+        response = Mock(json=lambda: {'message': 'Token re_private123 test-secret'})
+        details = provider_error_details(response)
+        self.assertNotIn('re_private123', details['provider_message'])
+        self.assertNotIn('test-secret', details['provider_message'])
+
+    def test_endpoint_logs_result_and_hides_exception_text(self):
+        app = Flask(__name__)
+        register_daily_email(app, Mock(side_effect=RuntimeError('sensitive connection string')))
+        with self.assertLogs(app.logger, level='WARNING') as logs:
+            response = app.test_client().get('/api/cron/daily-email',
+                headers={'Authorization': 'Bearer test-secret'})
+        self.assertEqual(response.status_code, 502)
+        self.assertEqual(response.json['error_type'], 'RuntimeError')
+        self.assertIn('delivery_error', str(logs.output))
+        self.assertNotIn('sensitive connection string', str(logs.output))
 
 
 if __name__ == '__main__':

@@ -14,7 +14,7 @@ from pymongo import ReturnDocument
 from pymongo.errors import DuplicateKeyError
 
 SITE_URL = 'https://aiiowebsite.vercel.app/'
-RECIPIENT = 'esong@mymail.mapua.edu.ph'
+RECIPIENT = 'ellasantosong71@gmail.com'
 MANILA = timezone(timedelta(hours=8))
 
 

@@ -68,6 +68,34 @@
       "image": "static/custom-gpt-method-selection.png",
       "image_alt": "Two-path Custom GPT Method Selection framework: complete requirements lead to Direct Instruction for a well-defined process, full control, and faster setup; missing details lead to the Interview Method for AI-guided questions and deeper discovery; both paths converge on creating instructions, configuring, and testing.",
       "published_at": "2026-11-01T08:48:07.628538+00:00"
+    },
+    {
+      "source_key": "ai-literacy-capability-map",
+      "source_type": "research",
+      "topic": "AI literacy",
+      "status": "ready",
+      "design_direction": "Six-node modular constellation around responsible participation; deep aubergine with cyan, magenta, amber, and mint accents; do not reuse earlier layouts.",
+      "title": "AI Literacy Capability Map",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "AI literacy is more than knowing how to use a tool. It means recognizing where AI is present, understanding how it works and where it falls short, applying it purposefully, evaluating its outputs, creating with it, and navigating ethical implications. These six capabilities work together to support responsible participation in learning, work, and society. #Framework #AILiteracy #ResponsibleAI #DigitalLiteracy",
+      "image": "static/ai-literacy-capability-map.png",
+      "image_alt": "AI Literacy Capability Map with six connected capabilities - recognize AI, know and understand, use and apply, evaluate outputs, create with AI, and navigate ethically - surrounding responsible participation.",
+      "research_sources": [
+        {
+          "title": "A systematic review of AI literacy conceptualization, constructs, and implementation and assessment efforts (2019-2023)",
+          "year": 2024,
+          "doi": "10.1016/j.caeo.2024.100173",
+          "url": "https://doi.org/10.1016/j.caeo.2024.100173",
+          "evidence": "Peer-reviewed systematic review synthesizing six AI-literacy constructs: recognize, know and understand, use and apply, evaluate, create, and navigate ethically."
+        },
+        {
+          "title": "What are artificial intelligence literacy and competency? A comprehensive framework to support them",
+          "year": 2024,
+          "doi": "10.1016/j.caeo.2024.100171",
+          "url": "https://doi.org/10.1016/j.caeo.2024.100171",
+          "evidence": "Peer-reviewed framework distinguishing AI literacy knowledge from competency in applying that knowledge beneficially."
+        }
+      ]
     }
   ],
   "future_topics_after_documents": [

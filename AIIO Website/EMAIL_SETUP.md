@@ -27,7 +27,7 @@ Nothing is sent until you configure the service and explicitly enable it.
    delivery log and the recipient inbox. That consumes today's email; subsequent
    runs that Philippine calendar day will skip sending. Check spam too.
 
-The recipient is fixed to `esong@mymail.mapua.edu.ph` in `daily_email.py`.
+The recipient is fixed by `RECIPIENT` in `daily_email.py`.
 No new Python dependencies are needed; the existing `requests` and `pymongo`
 packages are used. Local tests use mocked services and send no real email.
 
@@ -43,9 +43,15 @@ packages are used. Local tests use mocked services and send no real email.
   are supported. Posts without a title, text, or suitable image are skipped.
   Resend fetches the attachment; inaccessible or oversized images may cause failure.
 - Records accepted post identities in `aiio_database.email_delivery_state`.
-  Stable `source_key` values prevent reposts with that key being emailed again;
+  Stable `source_key` values identify previously emailed posts;
   otherwise MongoDB's `_id` is used. Keep this collection across deployments.
-- Skips the day when no eligible unsent post remains, and checks again tomorrow.
+- Gives eligible unsent posts priority, oldest numeric ID first. Once all have
+  been emailed, repeats eligible posts in that same order, one per Philippine
+  calendar day. New posts interrupt this rotation; afterward it resumes after
+  the last repeated post. The rotation wraps back to the first post each time.
+  Existing delivery history works without a migration.
+- Skips only when there are no eligible posts (for example, an empty website or
+  all posts missing required content). The daily schedule remains unchanged.
 - `accepted` means Resend accepted the request, not proof of inbox delivery.
   Check Resend for bounces or delivery problems.
 
@@ -63,7 +69,8 @@ protection expires after 24 hours, and blindly retrying could repeat a post.
 Check the Resend logs against the pending recipient, subject, time, and key:
 
 - If accepted, add `pending.key` to `sent_keys`, record the provider message ID
-  and the acceptance date in Philippine time as `last_sent_day`, then unset `pending`.
+  and the acceptance date in Philippine time as `last_sent_day`. If `pending.replay`
+  is true, also set `last_replayed_key` to `pending.key`, then unset `pending`.
 - If definitively never accepted, unset `pending` and rerun the cron.
 - If uncertain, leave it pending; do not delete history or blindly retry.
 

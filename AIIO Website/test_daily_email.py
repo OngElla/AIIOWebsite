@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 from flask import Flask
 from pymongo.errors import DuplicateKeyError
 
-from daily_email import deliver_daily, email_payload, register_daily_email, provider_error_details
+from daily_email import RECIPIENT, deliver_daily, email_payload, register_daily_email, provider_error_details
 
 
 class State:
@@ -61,13 +61,63 @@ class EmailTests(unittest.TestCase):
     def run_delivery(self, offset=timedelta()):
         return deliver_daily(self.posts, self.now + offset, self.send)
 
-    def test_daily_limit_different_posts_then_exhaustion(self):
+    def test_daily_limit_and_repeated_rotation(self):
         self.assertEqual(self.run_delivery()[0]['status'], 'accepted')
         self.assertEqual(self.run_delivery()[0]['status'], 'already_sent_today')
         self.assertEqual(self.run_delivery(timedelta(days=1))[0]['status'], 'accepted')
         subjects = [call.kwargs['json']['subject'] for call in self.send.call_args_list]
         self.assertEqual(subjects, ['AIIO Post: Post 1', 'AIIO Post: Post 2'])
-        self.assertEqual(self.run_delivery(timedelta(days=2))[0]['status'], 'no_eligible_posts')
+        for day in range(2, 6):
+            self.assertEqual(self.run_delivery(timedelta(days=day))[0]['status'], 'accepted')
+            self.assertEqual(self.run_delivery(timedelta(days=day))[0]['status'], 'already_sent_today')
+        subjects = [call.kwargs['json']['subject'] for call in self.send.call_args_list]
+        self.assertEqual(subjects, ['AIIO Post: Post 1', 'AIIO Post: Post 2'] * 3)
+        keys = [call.kwargs['headers']['Idempotency-Key'] for call in self.send.call_args_list]
+        self.assertEqual(len(set(keys)), 6)
+
+    def test_new_posts_take_priority_then_rotation_resumes(self):
+        for day in range(3):
+            self.run_delivery(timedelta(days=day))
+        self.items.append(dict(self.items[0], _id='3', id=3, title='Post 3'))
+        for day in range(3, 7):
+            self.run_delivery(timedelta(days=day))
+        subjects = [call.kwargs['json']['subject'] for call in self.send.call_args_list]
+        self.assertEqual(subjects, [f'AIIO Post: Post {i}' for i in (1, 2, 1, 3, 2, 3, 1)])
+
+    def test_single_post_repeats_daily(self):
+        self.items.pop()
+        for day in range(3):
+            self.assertEqual(self.run_delivery(timedelta(days=day))[0]['status'], 'accepted')
+        self.assertEqual(self.send.call_count, 3)
+
+    def test_empty_site_does_not_send(self):
+        self.items.clear()
+        self.assertEqual(self.run_delivery()[0]['status'], 'no_eligible_posts')
+        self.send.assert_not_called()
+
+    def test_replay_failure_preserves_cursor_and_saved_request(self):
+        for day in range(3):
+            self.run_delivery(timedelta(days=day))
+        previous = self.state.doc['last_replayed_key']
+        self.send.side_effect = TimeoutError('uncertain')
+        with self.assertRaises(TimeoutError):
+            self.run_delivery(timedelta(days=3))
+        pending = deepcopy(self.state.doc['pending'])
+        self.assertEqual(self.state.doc['last_replayed_key'], previous)
+        self.send.side_effect = None
+        self.run_delivery(timedelta(days=3, minutes=1))
+        self.assertEqual(self.send.call_args.kwargs['json'], pending['payload'])
+        self.assertEqual(self.send.call_args.kwargs['headers']['Idempotency-Key'], pending['idempotency_key'])
+        self.assertEqual(self.state.doc['last_replayed_key'], pending['key'])
+
+    def test_rotation_handles_removed_or_incomplete_posts(self):
+        for day in range(3):
+            self.run_delivery(timedelta(days=day))
+        self.items.pop(0)
+        self.assertEqual(self.run_delivery(timedelta(days=3))[0]['status'], 'accepted')
+        self.assertEqual(self.send.call_args.kwargs['json']['subject'], 'AIIO Post: Post 2')
+        self.items[0].pop('image')
+        self.assertEqual(self.run_delivery(timedelta(days=4))[0]['status'], 'no_eligible_posts')
 
     def test_ambiguous_failure_retries_exact_saved_request(self):
         self.send.side_effect = TimeoutError('uncertain')
@@ -109,7 +159,7 @@ class EmailTests(unittest.TestCase):
         self.assertNotIn('#Tag', payload['text'])
         self.assertEqual(payload['attachments'][0]['path'],
                          'https://aiiowebsite.vercel.app/static/framework.png')
-        self.assertEqual(payload['to'], ['esong@mymail.mapua.edu.ph'])
+        self.assertEqual(payload['to'], [RECIPIENT])
 
     def test_endpoint_authorization_disable_and_configuration(self):
         app = Flask(__name__)

@@ -108,23 +108,34 @@ def deliver_daily(posts, now=None, send=None):
                         'message': 'Check the pending email in Resend before recovery.'}, 409
         else:
             skipped = 0
+            eligible = []
             for post in posts.find({}).sort('id', 1):
                 key = post_key(post)
-                if key in doc.get('sent_keys', []):
-                    continue
                 try:
                     payload = email_payload(post, os.environ['EMAIL_FROM'])
                 except ValueError:
                     skipped += 1
                     continue
-                pending = {'key': key, 'created_at': now, 'payload': payload,
-                           'idempotency_key': 'aiio-' + uuid4().hex}
-                result = state.update_one(owner, {'$set': {'pending': pending}})
-                if result.matched_count != 1:
-                    raise RuntimeError('Email lock lost before saving request.')
-                break
-            if not pending:
+                eligible.append((key, payload))
+            if not eligible:
                 return {'status': 'no_eligible_posts', 'skipped_incomplete': skipped}, 200
+
+            sent_keys = set(doc.get('sent_keys', []))
+            selected = next((item for item in eligible if item[0] not in sent_keys), None)
+            replay = selected is None
+            if replay:
+                # Resume the old-post rotation after any newly published posts.
+                keys = [item[0] for item in eligible]
+                previous = doc.get('last_replayed_key')
+                index = (keys.index(previous) + 1) % len(keys) if previous in keys else 0
+                selected = eligible[index]
+            key, payload = selected
+            pending = {'key': key, 'created_at': now, 'payload': payload,
+                           'replay': replay,
+                           'idempotency_key': 'aiio-' + uuid4().hex}
+            result = state.update_one(owner, {'$set': {'pending': pending}})
+            if result.matched_count != 1:
+                raise RuntimeError('Email lock lost before saving request.')
 
         response = send(
             'https://api.resend.com/emails',
@@ -139,10 +150,13 @@ def deliver_daily(posts, now=None, send=None):
         message_id = response.json().get('id')
         if not message_id:
             raise RuntimeError('Email provider returned no message ID.')
+        accepted = {'last_sent_day': day, 'last_message_id': message_id,
+                    'last_accepted_at': now}
+        if pending.get('replay'):
+            accepted['last_replayed_key'] = pending['key']
         result = state.update_one(owner, {
             '$addToSet': {'sent_keys': pending['key']},
-            '$set': {'last_sent_day': day, 'last_message_id': message_id,
-                     'last_accepted_at': now},
+            '$set': accepted,
             '$unset': {'pending': ''},
         })
         if result.matched_count != 1:

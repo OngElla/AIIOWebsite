@@ -97,6 +97,41 @@
         }
       ],
       "published_at": "2026-11-07T13:38:32.547243+00:00"
+    },
+    {
+      "source_key": "campus-ai-policy-canvas",
+      "source_type": "research",
+      "topic": "AI policy",
+      "status": "ready",
+      "design_direction": "Bold Swiss three-panel policy canvas with pedagogical, governance, and operational dimensions; do not reuse earlier layouts.",
+      "title": "Campus AI Policy Canvas",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "A useful campus AI policy needs more than rules. Connect pedagogical choices such as authentic assessment and balanced adoption with governance for permitted use, privacy, equity, security, transparency, and attribution. Then make the policy workable through training, implementation tools, monitoring, and regular updates. Co-design it with students, educators, leaders, and support teams so responsibilities stay clear as AI changes. #Framework #AIPolicy #ResponsibleAI #HigherEducation",
+      "image": "static/campus-ai-policy-canvas.png",
+      "image_alt": "Campus AI Policy Canvas with three coordinated dimensions: pedagogical actions for assessment and capability, governance actions for permitted use and safeguards, and operational actions for support, implementation, monitoring, and updates.",
+      "research_sources": [
+        {
+          "title": "A comprehensive AI policy education framework for university teaching and learning",
+          "year": 2023,
+          "doi": "10.1186/s41239-023-00408-3",
+          "url": "https://doi.org/10.1186/s41239-023-00408-3",
+          "evidence": "Peer-reviewed study proposing coordinated pedagogical, governance, and operational dimensions for university AI policy."
+        },
+        {
+          "title": "AI and ethics: Investigating the first policy responses of higher education institutions to the challenge of generative AI",
+          "year": 2024,
+          "doi": "10.1057/s41599-024-03526-z",
+          "url": "https://doi.org/10.1057/s41599-024-03526-z",
+          "evidence": "Peer-reviewed analysis identifying accountability, human oversight, transparency, and inclusiveness as central ethical policy dimensions."
+        },
+        {
+          "title": "Generative AI in higher education: A global perspective of institutional adoption policies and guidelines",
+          "year": 2025,
+          "doi": "10.1016/j.caeai.2024.100348",
+          "url": "https://doi.org/10.1016/j.caeai.2024.100348",
+          "evidence": "Peer-reviewed global analysis highlighting ethical-use guidance, authentic assessment, and training for staff and students."
+        }
+      ]
     }
   ],
   "future_topics_after_documents": [

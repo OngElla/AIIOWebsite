@@ -102,7 +102,7 @@
       "source_key": "campus-ai-policy-canvas",
       "source_type": "research",
       "topic": "AI policy",
-      "status": "ready",
+      "status": "published",
       "design_direction": "Bold Swiss three-panel policy canvas with pedagogical, governance, and operational dimensions; do not reuse earlier layouts.",
       "title": "Campus AI Policy Canvas",
       "author": "Artificial Intelligence Integration Office",
@@ -131,7 +131,8 @@
           "url": "https://doi.org/10.1016/j.caeai.2024.100348",
           "evidence": "Peer-reviewed global analysis highlighting ethical-use guidance, authentic assessment, and training for staff and students."
         }
-      ]
+      ],
+      "published_at": "2026-11-18T14:27:37.590940+00:00"
     }
   ],
   "future_topics_after_documents": [

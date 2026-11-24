@@ -138,7 +138,7 @@
       "source_key": "best-use-ai-practice-ladder",
       "source_type": "research",
       "topic": "Best-use AI practices",
-      "status": "ready",
+      "status": "published",
       "design_direction": "Ascending editorial staircase with a continuous human-judgment safety rail; warm ivory, forest green, burnt orange, and cobalt; do not reuse earlier layouts.",
       "title": "Best-Use AI Practice Ladder",
       "author": "Artificial Intelligence Integration Office",
@@ -160,7 +160,8 @@
           "url": "https://doi.org/10.1007/s43681-025-00768-8",
           "evidence": "Peer-reviewed Delphi consensus translating regulation, data security, quality control, originality, bias mitigation, accountability, and transparency into concrete checks for responsible GenAI use."
         }
-      ]
+      ],
+      "published_at": "2026-11-24T13:54:47.534571+00:00"
     }
   ],
   "future_topics_after_documents": [

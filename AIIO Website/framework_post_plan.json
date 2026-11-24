@@ -133,6 +133,34 @@
         }
       ],
       "published_at": "2026-11-18T14:27:37.590940+00:00"
+    },
+    {
+      "source_key": "best-use-ai-practice-ladder",
+      "source_type": "research",
+      "topic": "Best-use AI practices",
+      "status": "ready",
+      "design_direction": "Ascending editorial staircase with a continuous human-judgment safety rail; warm ivory, forest green, burnt orange, and cobalt; do not reuse earlier layouts.",
+      "title": "Best-Use AI Practice Ladder",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "Use AI well by keeping people in charge at every step. Check the rules before you begin, define the goal, protect private information, give the tool clear context and limits, then verify its output against evidence before revising. Finally, acknowledge how AI helped and reflect on the decisions that remained yours. AI can support the work, but responsibility stays human. #Framework #BestUseAI #ResponsibleAI #AILiteracy",
+      "image": "static/best-use-ai-practice-ladder.png",
+      "image_alt": "Best-Use AI Practice Ladder with six ascending steps: check permission, define the goal, protect inputs, guide the tool, verify and revise, and disclose and reflect, connected by a human-judgment safety rail.",
+      "research_sources": [
+        {
+          "title": "Developing a practical student guide for responsible and reflective use of GenAI in higher education",
+          "year": 2026,
+          "doi": "10.1007/s40979-026-00237-7",
+          "url": "https://doi.org/10.1007/s40979-026-00237-7",
+          "evidence": "Peer-reviewed, classroom-informed guide emphasizing instructor permission, data privacy, critical review and revision, attribution, preserved drafts, independent judgment, and AI as support rather than a substitute for learning."
+        },
+        {
+          "title": "Core principles of responsible generative AI usage in research",
+          "year": 2025,
+          "doi": "10.1007/s43681-025-00768-8",
+          "url": "https://doi.org/10.1007/s43681-025-00768-8",
+          "evidence": "Peer-reviewed Delphi consensus translating regulation, data security, quality control, originality, bias mitigation, accountability, and transparency into concrete checks for responsible GenAI use."
+        }
+      ]
     }
   ],
   "future_topics_after_documents": [

@@ -246,6 +246,7 @@ function setupPostForm() {
     const attachmentInput = document.getElementById('post-attachment');
     const preview = document.getElementById('attachment-preview');
     const status = document.getElementById('attachment-status');
+    const removeAttachment = document.getElementById('remove-attachment');
     let previewURL;
     function clearPreview() {
         if (previewURL) URL.revokeObjectURL(previewURL);
@@ -253,7 +254,14 @@ function setupPostForm() {
         preview.hidden = true;
         preview.removeAttribute('src');
         status.textContent = '';
+        removeAttachment.hidden = true;
     }
+    removeAttachment.addEventListener('click', () => {
+        attachmentInput.value = '';
+        clearPreview();
+        status.textContent = 'Attachment removed.';
+        attachmentInput.focus();
+    });
     attachmentInput.addEventListener('change', () => {
         clearPreview();
         const file = attachmentInput.files[0];
@@ -264,6 +272,7 @@ function setupPostForm() {
             return;
         }
         status.textContent = file.name;
+        removeAttachment.hidden = false;
         if (/^image\/(png|jpeg|gif|webp)$/.test(file.type)) {
             previewURL = URL.createObjectURL(file);
             preview.src = previewURL;

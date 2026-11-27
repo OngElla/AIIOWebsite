@@ -118,6 +118,11 @@ function createPostCardHTML(post) {
         </figure>
     ` : '';
 
+    const attachment = post.attachment;
+    const attachmentHTML = attachment && /^\/api\/attachments\/[a-f0-9]{32}\/[A-Za-z0-9._-]+$/.test(attachment.url || '') ? `
+        <p style="overflow-wrap:anywhere"><a href="${escapeHTML(attachment.url)}" download="${escapeHTML(attachment.name)}" style="color:var(--cyan-glow)">Download ${escapeHTML(attachment.name)}</a> (${Math.ceil(attachment.size / 1024)} KB)</p>
+    ` : '';
+
     return `
         <div class="post-card" id="post-${post.id}">
             <div class="post-header">
@@ -128,6 +133,7 @@ function createPostCardHTML(post) {
             <div class="post-author">Published by: <strong>${escapeHTML(post.author || 'AIIO Team')}</strong></div>
             ${frameworkImageHTML}
             <div class="post-content">${formattedContent}</div>
+            ${attachmentHTML}
             
             ${isEmployee ? `
                 <div class="post-actions">
@@ -151,6 +157,7 @@ function createPostCardHTML(post) {
 
 function safeImageURL(value) {
     const url = String(value || '').trim();
+    if (/^\/api\/attachments\/[a-f0-9]{32}\/[A-Za-z0-9._-]+$/.test(url)) return url;
     if (/^\/static\/[A-Za-z0-9._/-]+$/.test(url)) return url;
     if (/^https:\/\//i.test(url)) return url;
     if (/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=\s]+$/i.test(url)) return url;
@@ -236,6 +243,34 @@ function setupPostForm() {
     const postForm = document.getElementById('create-post-form');
     if (!postForm) return;
 
+    const attachmentInput = document.getElementById('post-attachment');
+    const preview = document.getElementById('attachment-preview');
+    const status = document.getElementById('attachment-status');
+    let previewURL;
+    function clearPreview() {
+        if (previewURL) URL.revokeObjectURL(previewURL);
+        previewURL = null;
+        preview.hidden = true;
+        preview.removeAttribute('src');
+        status.textContent = '';
+    }
+    attachmentInput.addEventListener('change', () => {
+        clearPreview();
+        const file = attachmentInput.files[0];
+        if (!file) return;
+        if (file.size > 3 * 1024 * 1024 || file.size === 0) {
+            attachmentInput.value = '';
+            status.textContent = 'Choose a nonempty file up to 3 MB.';
+            return;
+        }
+        status.textContent = file.name;
+        if (/^image\/(png|jpeg|gif|webp)$/.test(file.type)) {
+            previewURL = URL.createObjectURL(file);
+            preview.src = previewURL;
+            preview.hidden = false;
+        }
+    });
+
     postForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const title = document.getElementById('post-title').value.trim();
@@ -245,22 +280,32 @@ function setupPostForm() {
 
         if (!title || !content) return alert('Please enter both a title and content.');
 
+        const body = new FormData();
+        Object.entries({title, category, author, content}).forEach(([key, value]) => body.append(key, value));
+        if (attachmentInput.files[0]) body.append('attachment', attachmentInput.files[0]);
+        const button = postForm.querySelector('button[type="submit"]');
+        button.disabled = true;
+        button.textContent = 'Publishing…';
+
         try {
             const res = await fetch('/api/post', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ title, category, author, content })
+                body
             });
             const data = await res.json();
 
             if (data.success) {
                 postForm.reset();
+                clearPreview();
                 await loadPosts();
             } else {
                 alert(data.message || 'Error creating post.');
             }
         } catch (err) {
             alert('Failed to connect to server.');
+        } finally {
+            button.disabled = false;
+            button.textContent = 'Publish Post';
         }
     });
 }

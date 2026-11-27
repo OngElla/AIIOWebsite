@@ -109,7 +109,7 @@ def deliver_daily(posts, now=None, send=None):
         else:
             skipped = 0
             eligible = []
-            for post in posts.find({}).sort('id', 1):
+            for post in posts.find({}, {'attachment_data': 0}).sort('id', 1):
                 key = post_key(post)
                 try:
                     payload = email_payload(post, os.environ['EMAIL_FROM'])

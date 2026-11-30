@@ -162,6 +162,34 @@
         }
       ],
       "published_at": "2026-11-24T13:54:47.534571+00:00"
+    },
+    {
+      "source_key": "student-ai-assistant-partnership-model",
+      "source_type": "research",
+      "topic": "Student AI assistants",
+      "status": "ready",
+      "design_direction": "Open-book partnership blueprint with four pedagogical support areas, a student-agency spine, and four guardrail bookmarks; do not reuse earlier layouts.",
+      "title": "Student AI Assistant Partnership Model",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "A student AI assistant should strengthen learning, not take it over. Use it to explain course concepts, create opportunities for practice, surface gaps through feedback, and guide students toward the right resources or human support. Keep every interaction grounded in approved course materials, protect personal data, verify important outputs, and preserve the student's agency over final decisions. #Framework #StudentAIAssistant #ResponsibleAI #HigherEducation",
+      "image": "static/student-ai-assistant-partnership-model.png",
+      "image_alt": "Student AI Assistant Partnership Model shown as an open book with four support roles: explain, practice, feedback, and navigate; a central student-agency spine; and guardrails for course grounding, privacy, output verification, and human escalation.",
+      "research_sources": [
+        {
+          "title": "Pedagogical AI conversational agents in higher education: a conceptual framework and survey of the state of the art",
+          "year": 2025,
+          "doi": "10.1007/s11423-025-10447-4",
+          "url": "https://doi.org/10.1007/s11423-025-10447-4",
+          "evidence": "Peer-reviewed survey of 92 studies organizing pedagogical AI conversational agents around instructional, cognitive, and pastoral purposes, while highlighting opportunities for assessment, reflection, administration, and personalization."
+        },
+        {
+          "title": "Bridging LMS and generative AI: dynamic course content integration (DCCI) for enhancing student satisfaction and engagement via the ask ME assistant",
+          "year": 2025,
+          "doi": "10.1007/s40692-025-00367-w",
+          "url": "https://doi.org/10.1007/s40692-025-00367-w",
+          "evidence": "Peer-reviewed mixed-methods pilot showing the value of grounding an assistant in current course content for relevant support and self-directed learning, while warning against hallucination, over-reliance, and weakened student-teacher interaction."
+        }
+      ]
     }
   ],
   "future_topics_after_documents": [

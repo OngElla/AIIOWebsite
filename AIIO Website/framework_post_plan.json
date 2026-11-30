@@ -167,7 +167,7 @@
       "source_key": "student-ai-assistant-partnership-model",
       "source_type": "research",
       "topic": "Student AI assistants",
-      "status": "ready",
+      "status": "published",
       "design_direction": "Open-book partnership blueprint with four pedagogical support areas, a student-agency spine, and four guardrail bookmarks; do not reuse earlier layouts.",
       "title": "Student AI Assistant Partnership Model",
       "author": "Artificial Intelligence Integration Office",
@@ -189,7 +189,8 @@
           "url": "https://doi.org/10.1007/s40692-025-00367-w",
           "evidence": "Peer-reviewed mixed-methods pilot showing the value of grounding an assistant in current course content for relevant support and self-directed learning, while warning against hallucination, over-reliance, and weakened student-teacher interaction."
         }
-      ]
+      ],
+      "published_at": "2026-11-30T04:52:20.842010+00:00"
     }
   ],
   "future_topics_after_documents": [

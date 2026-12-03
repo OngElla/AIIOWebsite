@@ -1,0 +1,29 @@
+AIIO Hub Instruction Prompt
+
+A.	Create a Folder.
+-	Create a folder on the local drive and name it “Project” or “OJT Project” to include all the needed information on the prompt.
+-	Inside the folder create another folder and name it “AIIO Website”. 
+-	Afterward, include in the folder the VS code for the website as well as the ‘aiio-framework-content-generator’ MD file. This will allow the AI to know the  framework for the post.
+
+B.	Building Prompt.
+-	Open the ChatGPT Application and then add a project by clicking the “+” sign. Afterward, name the project “AIIO Social Media” and add the AIIO Website folder.
+-	On the chat, choose GPT-5.6 Sol, Medium for the AI.
+-	Afterward include the instruction below to the chat:
+Task:
+For this project I want you to create a post which is a framework with an image and provide a small caption or a summary and include a hashtag. It will be posted automatically every 5 days using this documentation I will provide. This includes the following:
+   The documentation will be the topic of the post. Choose one of the documents to be posted every days.
+   The post must contain an framework image of the document a small summary or caption about the framework based on the chosen document and hashtag for the website to know on which to categorize the post.
+   Include a hashtag of framework
+   Include the post as well under the framework section aside from the homepage
+  Make the format mix of formal and friendly and make it like a social media post.
+  The Framework image must be different in design for every post
+  No post must be the same topic. Once all the documents has been posted create a framework about the topic of AI literacy, AI Policy, Best used AI, Student AI Assistant, and so on. You can based the post on the Research paper available online.
+ ONLY get a topic outside the documents ONCE ALL the topic in the documents has been posted.
+ Do not repeat the same topic.
+ Please see the file for the topic.
+Include the framework image
+ Please used this link for the website: aiiowebsite.vercel.app
+       Please ask me a question if further information is needed.
+-	Include the files of the previous work and research and add it before sending the instruction.
+-	Once done the Custom GPT will provide an output and every 5 days it will automate the task to post on the website.
+ 

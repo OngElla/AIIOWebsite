@@ -191,6 +191,34 @@
         }
       ],
       "published_at": "2026-11-30T04:52:20.842010+00:00"
+    },
+    {
+      "source_key": "designing-assessments-for-the-ai-era",
+      "source_type": "research",
+      "topic": "Responsible AI assessment",
+      "status": "ready",
+      "design_direction": "Two-column alignment matrix on pale pink architectural drafting paper with burgundy lettering.",
+      "title": "Designing Assessments for the AI Era",
+      "author": "Artificial Intelligence Integration Office",
+      "caption": "Revising an assignment? Start with the skill students need to demonstrate. State where AI use is allowed, then ask for evidence that fits the learning outcome, such as a marked-up draft, a realistic task, or a short explanation of a key decision. Choose an accessible format and share the grading criteria up front. #Framework #AssessmentDesign #ResponsibleAI #HigherEducation",
+      "image": "static/designing-assessments-for-the-ai-era.png",
+      "image_alt": "Assessment design matrix with three rows: name the skill students must show, state where AI use is allowed, and choose evidence such as drafts, applied tasks, or a short defense. Use an accessible format and grade against the learning outcome.",
+      "research_sources": [
+        {
+          "title": "Reimagining the Artificial Intelligence Assessment Scale: A refined framework for educational assessment",
+          "year": 2025,
+          "doi": "10.53761/rrm4y757",
+          "url": "https://doi.org/10.53761/rrm4y757",
+          "evidence": "Supports specifying appropriate AI use when communicating task expectations and redesigning assessments for validity."
+        },
+        {
+          "title": "Higher education assessments in the age of GenAI: a systematic review",
+          "year": 2026,
+          "doi": "10.1186/s41239-026-00627-4",
+          "url": "https://doi.org/10.1186/s41239-026-00627-4",
+          "evidence": "Identifies process evidence, authentic tasks, and oral or dialogical approaches across 72 studies, with accessibility and clear criteria as implementation considerations."
+        }
+      ]
     }
   ],
   "future_topics_after_documents": [

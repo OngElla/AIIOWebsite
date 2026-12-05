@@ -196,7 +196,7 @@
       "source_key": "designing-assessments-for-the-ai-era",
       "source_type": "research",
       "topic": "Responsible AI assessment",
-      "status": "ready",
+      "status": "published",
       "design_direction": "Two-column alignment matrix on pale pink architectural drafting paper with burgundy lettering.",
       "title": "Designing Assessments for the AI Era",
       "author": "Artificial Intelligence Integration Office",
@@ -218,7 +218,8 @@
           "url": "https://doi.org/10.1186/s41239-026-00627-4",
           "evidence": "Identifies process evidence, authentic tasks, and oral or dialogical approaches across 72 studies, with accessibility and clear criteria as implementation considerations."
         }
-      ]
+      ],
+      "published_at": "2026-12-05T15:43:03.424023+00:00"
     }
   ],
   "future_topics_after_documents": [
